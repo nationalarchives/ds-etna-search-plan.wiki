@@ -1,1 +1,1 @@
-## # Etna Search weeknotes
+## Etna Search weeknotes
