@@ -18,9 +18,10 @@ To help us deliver the Search Beta we've once again partnered with [Numiko](http
 * We've also been discussing switching from Elasticsearch to [OpenSearch](https://aws.amazon.com/opensearch-service/the-elk-stack/what-is-opensearch/), Amazon's new service based on Elasticsearch 7.10.2 and Kibana 7.10.2. The team has discussed at length the pros and cons of both technologies, which are largely identical at this point in time, as well as our future plans. We believe OpenSearch is the best fit for our MVP, but we will review this in March '22 to ensure this remains the right choice.
 
 
-
 ## What we're doing next week
-* Sprint 0 starts on Tuesday, with a planning session. The goals of this sprint are to define the user journey through the Etna Search experience and where they intersect with the other Beta services. This will also allow us to identify all the screens and interactions that we'll need to wireframe and test in coming weeks. This process is vital to capture all the UI requirements so that development can begin in the New Year.
+* Our first sprint, Sprint 0 starts on Tuesday, with a planning session. 
+* The goals of this sprint are to define the user journey through the Etna Search experience and where they intersect with the other [Beta services](https://beta.nationalarchives.gov.uk/)(login required). This will also allow us to identify all the screens and interactions that we'll need to wireframe and test in coming weeks. This process is vital to capture all the UI requirements so that development can begin in the New Year.
+* We'll also be involving stakeholder and subject matter experts from Archive Sector Development, Cataloguing and CEE in this process, so we can be confident we're capturing the needs of our business users too.
  
 ## Don't forget
 
