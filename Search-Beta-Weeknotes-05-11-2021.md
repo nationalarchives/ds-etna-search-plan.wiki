@@ -7,7 +7,7 @@ Search Beta aims to build, in 4 months, an MVP of a new search service that will
 * Search other archives records
 * Search website content and media
 
-We're also hoping to greatly improve the presentation of search results, filters, help and guidance and general user experience. At the same time we need to be realistic about what is achievable in the allocated time for this project. Search is vital to uncovering records within our catalogue and we want to ensure all users can find what they want and can access it quickly and easily. We also want to preserve the current features of Discovery that work well but, wherever possible, to improve upon those too.
+We're also hoping to greatly improve the presentation of search results, filters, help and guidance and general user experience. At the same time we need to be realistic about what is achievable in the allocated time for this project. Search is vital to uncovering records within our catalogue and we want to ensure all users can find what they want and can access it quickly and easily. We also want to preserve the current features of Discovery that work well and wherever possible, improve upon those too.
 
 To help us deliver the Search Beta we've once again partnered with [Numiko](https://numiko.com/) and [K-Int](https://www.k-int.com/). They'll be working with us over the next 4 months.
 
