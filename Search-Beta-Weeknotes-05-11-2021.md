@@ -1,6 +1,6 @@
 These are the weeknotes for the Search Beta, part of the Etna Public Beta project. Each week we'll round up the team's activities and discuss issues that we encounter.
 
-## What is the Search Beta?
+## What is Search Beta?
 The Search Beta aims to build, in 4 months, an MVP of a new search service that will eventually replaced the Discovery and TNA website search.  We know the Search Beta must include the following:
 
 * Search the TNA catalogue
