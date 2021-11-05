@@ -22,7 +22,7 @@ To help us deliver the Search Beta we've once again partnered with [Numiko](http
 
 ## What we're doing next week
 * Works gets properly underway next week with the first sprint, Sprint 0, which starts on Tuesday with a planning session. Once again we've formed a multidisciplinary team, called the Finding team, to build the MVP. Most of the team worked on the Private Beta (and Alpha before it), but we're also welcoming a few new faces to help us through the next few months.
-* The goals of this sprint are to define the user journey through the Etna Search experience and where they intersect with the other [Beta services](https://beta.nationalarchives.gov.uk/)(login required). This will also allow us to identify all the screens and interactions that we'll need to wireframe and test in coming weeks. This process is vital to capture all the UI requirements so that development can begin in the New Year.
+* The goals of this sprint are to define the user journey through the Etna Search experience and where they intersect with the other [Beta services](https://beta.nationalarchives.gov.uk/)(login required). This will also allow us to identify all the screens and interactions that we'll need to wireframe and test in coming weeks. Our aim is to complete all UX and design work before Christmas so that development can begin in the New Year.
 * We'll also be involving stakeholder and subject matter experts from Archive Sector Development, Cataloguing and CEE in this process, so we can be confident we're capturing the needs of our business users too.
  
 ## Don't forget
