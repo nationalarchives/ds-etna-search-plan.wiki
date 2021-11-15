@@ -1,4 +1,4 @@
-
+Welcome to the wiki of Etna Search Beta - a new search service that will eventually replace the Discovery and TNA website search. 
 
 ## Etna Search weeknotes
 
