@@ -1,11 +1,11 @@
 
 ## What we did last week
 
-* Our focus was sketching out the user journeys for the Search Beta, for new/first time users and expert users. The journey for new/first-time users begins, as so many of our online activities do, in Google, Bing or another search engine. In some cases users may encounter our content in those search results in a complete form, such as a video, image or [rich snippet](https://ahrefs.com/blog/rich-snippets/). But eventually they will arrive on our website, expecting to find content that is relevant and useful. Their onward journey may then involve using the global search and this is the journey we are interested in capturing. 
+* The user journey mapping work got underway this week, with sessions to lay out the expected user journeys for new/first time users and expert users. The journey for new/first-time users begins, as so many of our online activities do, in Google, Bing or another search engine. In some cases users may encounter our content in those search results in a complete form, such as a video, image or [rich snippet](https://ahrefs.com/blog/rich-snippets/). But eventually they will arrive on our website, expecting to find content that is relevant and useful. Their onward journey may then involve using the global search and this is the journey we are interested in capturing. For expert users, their journey usually begins in search on our site. These users are more confident and have a clearer idea of what to look for and how to conduct research using our catalogue. Our task here to clearly present search results so that expert users can filter their queries.
 
 
 ## What we're doing next week
-* 
+* With the Public Beta on the horizon we'll be discussing how to migrate Etna to AWS and configure the environment for the public access. While the Private Beta only had to accommodate a few hundred users, the Public Beta will be open to all. We are anticipating considerable interest in the new search, so we're building for scale and fully expecting 700K users or more in our first month.
  
 ## Don't forget
 
