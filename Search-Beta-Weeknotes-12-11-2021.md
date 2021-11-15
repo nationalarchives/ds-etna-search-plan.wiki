@@ -1,15 +1,15 @@
 
 ## What we did last week
 
-* The user journey mapping work got underway this week, with sessions to lay out the expected user journeys for new/first time users and expert users.
+* The user journey mapping work got underway this week, with sessions to lay out the expected user journeys for new/first time users and expert users. 
 * The journey for new/first-time users begins, as so many of our online activities do, in Google, Bing or another search engine. In some cases users may encounter our content in those search results in a complete form, such as a video, image or [rich snippet](https://ahrefs.com/blog/rich-snippets/). But eventually they will arrive on our website, expecting to find content that is relevant and useful. Their onward journey may then involve using the global search and this is the journey we are interested in capturing.
 * For expert users, their journey usually begins in search on our site. These users are more confident and have a clearer idea of what to look for and how to conduct research using our catalogue. Our task here to clearly present search results so that expert users can filter their queries.
 
 
 ## What we're doing next week
-* With the Public Beta on the horizon we'll be discussing how to migrate Etna to AWS and configure the environment for the public access. While the Private Beta only had to accommodate a few hundred users, the Public Beta will be open to all. We are anticipating considerable interest in the new search, so we're building for scale and fully expecting 700K users or more in our first month.
-* The user journeys will be shared with colleagues from Archive Sector Development, Cataloguing and CEE to review the steps we've identified from a business perspective. We're keen to capture business needs and to ensure we're approaching search with all users in mind, including users at TNA who use search for day-to-day business and research activities.
-* Work will begin on the user flow. Based on the user journey, a user flow is a more detailed step-by-step illustration of the user's actions through search. It captures interactions, decisions and pain points and ultimately helps identify the key screens that need to be wire-framed and designed before development begins. Our aim is to complete this work by the end of the sprint and share the outcomes with the wider organisation in our next Show and Tell.
+* With the Public Beta on the horizon we'll be discussing how to migrate Etna from platform.sh to AWS and configure the environment for the public access. While the Private Beta accommodated a few hundred users, the Public Beta will be open to all. We are anticipating considerable interest in the new search, so we're building for scale and fully expect 700K users or more in our first month.
+* Once completed to the best of our knowledge, the user journeys will be shared with colleagues from Archive Sector Development, Cataloguing and CEE. We're keen to capture business needs and to ensure we're approaching search with all users in mind, including business users at TNA and other archives, who use search for day-to-day activities.
+* This week work will begin on the user flow diagram. Based on the user journey, a user flow is a more detailed step-by-step illustration of the user's actions through search. It captures interactions, decisions and pain points and ultimately helps the team identify the key screens that need to be wire-framed and designed before development begins. Our aim is to complete this work by the end of the sprint and share the outcomes with the wider organisation in our next Show and Tell.
  
 ## Don't forget
 
