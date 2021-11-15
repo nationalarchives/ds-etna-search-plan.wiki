@@ -6,6 +6,8 @@
 
 ## What we're doing next week
 * With the Public Beta on the horizon we'll be discussing how to migrate Etna to AWS and configure the environment for the public access. While the Private Beta only had to accommodate a few hundred users, the Public Beta will be open to all. We are anticipating considerable interest in the new search, so we're building for scale and fully expecting 700K users or more in our first month.
+* The user journeys will be shared with colleagues from Archive Sector Development, Cataloguing and CEE to review the steps we've identified from a business perspective.
+* Work will continue on the user flow. Based on the user journey, a user flow is a more detailed step-by-step illustration of the user's actions through search. It captures interactions, decisions and decisions and ultimately helps identify the key screens that need to be wire-framed and designed before development begins. Our aim is to complete this work by the end of the sprint.
  
 ## Don't forget
 
