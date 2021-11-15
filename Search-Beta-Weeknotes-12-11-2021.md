@@ -4,6 +4,7 @@
 * The user journey mapping work got underway this week, with sessions to lay out the expected user journeys for new/first time users and expert users. 
 * The journey for new/first-time users begins, as so many of our online activities do, in Google, Bing or another search engine. In some cases users may encounter our content in those search results in a complete form, such as a video, image or [rich snippet](https://ahrefs.com/blog/rich-snippets/). But eventually they will arrive on our website, expecting to find content that is relevant and useful. Their onward journey may then involve using the global search and this is the journey we are interested in capturing.
 * For expert users, their journey usually begins in search on our site. These users are more confident and have a clearer idea of what to look for and how to conduct research using our catalogue. Our task here to clearly present search results so that expert users can filter their queries.
+* By capturing these two broad user journeys we can cover the majority of search scenarios all our users are likely to undertake. User journeys are key to all future work, so it's important we take the time at this stage in the project to make them as accurate and usable as possible. But like all UX artefacts they are living documents and will be revised as the project progresses.
 
 
 ## What we're doing next week
