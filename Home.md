@@ -1,4 +1,4 @@
-This is the wiki of the Etna Search Beta - a new search service that aims to vastly improve our users ability to find records and content. This wiki is a home for user research, weeknotes and technical documentation.
+The Search Beta is a new search service that aims to vastly improve our users ability to find records and content. This wiki is a home for user research, weeknotes and technical documentation related to this project.
 
 ## Etna Search weeknotes
 
