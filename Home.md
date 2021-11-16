@@ -1,5 +1,5 @@
 ## About Search Beta
-The Search Beta is a new search service that aims to vastly improve our users ability to find records and content. This wiki is a home for user research, weeknotes and technical documentation related to this project.
+The Search Beta is a new search service that aims to vastly improve our users ability to find records and content. This wiki is a home for published user research, weeknotes and technical documentation related to this project.
 
 ##  Weeknotes
 
