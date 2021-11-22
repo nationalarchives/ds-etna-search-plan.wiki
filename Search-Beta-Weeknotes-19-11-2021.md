@@ -7,10 +7,10 @@
 
 
 ## What we're doing next week
-* Sprint 1 planning
-* Finalising the user flow
-* Wireframing the screens
-* Planning for user testing of the wireframes in early Dec.
+* Sprint 0 comes to an end on Monday, with Sprint 1 planning taking place on Tuesday. 
+* Sprint 1 will continue with finalising the user flow, in particular identifying all screens that need to be wireframed before development can begin in January.
+* We'll be having a number of collaborative wireframing sessions with our supplier Numiko/K-Int to sketch out the main interactions the user will undertake during their search experience. In the past these collaborative sessions have been a highly productive way to capture a holistic view of the service, drawing on expertise from UX, designers and developers, while providing all team members valuable sight of the process and much needed context to the service we'll be working on for the next three months (and beyond).
+* Once the interactive wireframes have been produced, we'll be in a position to do some early user testing. So this sprint will also see our UX team planning for some sessions in early December. We've already begun the recruitment process and will hopefully have a list of willing participants available to provide feedback on our first iteration. 
  
 ## Don't forget
 
