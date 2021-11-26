@@ -1,8 +1,9 @@
 
 ## What we did last week
 
+* Sprint 1 got underway on Tuesday with a planning session. Focus for this sprint is signing off the user flow and creating interactive wireframes of the search screens for user testing in December.
 * User flow
-* Advanced search discussion
+
 
 
 ## What we're doing next week
