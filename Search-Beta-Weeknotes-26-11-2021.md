@@ -2,7 +2,7 @@
 ## What we did last week
 
 * Sprint 1 got underway on Tuesday with a planning session. Focus for this sprint is signing off the user flow and creating interactive wireframes of the search screens for user testing in December.
-* We are now on [version 0.0.2](https://github.com/nationalarchives/ds-etna-search/blob/main/Iterations/0.0.2/0.0.2.drawio.pdf) of the user flow. Following a review session with Numiko/K-Int we made some changes to reflect the data requirements.
+* We are now on [version 0.0.2](https://github.com/nationalarchives/ds-etna-search/blob/main/Iterations/0.0.2/0.0.2.drawio.pdf) of the user flow. Following a review session with Numiko/K-Int we made some changes to reflect the data requirements and other refinements based on feedback from the user journey. The user flow is now almost complete, with a few outstanding elements to discuss...
 * One particular area of discussion has been 'Advanced search', a [feature](https://discovery.nationalarchives.gov.uk/advanced-search) in Discovery that's only used by 4% of our users but contains key functionality, such as being able to build queries with filters. We want to preserve this extended functionality in our new search by rolling it into the default search. From previous user research we know that the term 'Advanced search' can be a barrier. It suggests a high level of digital confidence is needed to use it, whereas the functionality is useful to all users. By integrating the Advanced search features we hope to improve the user experience for all users. However, we'll test this approach with our users to see if it the right one.
 
 
