@@ -10,7 +10,7 @@
 ## What we're doing next week
 * On Monday and Tuesday we'll be holding two collaborative wireframe workshops to sketch out the screens for each stage in the user journey. In the past we've done these sessions on site and it allows all team members to contribute to shaping the MVP. Doing these workshops remotely has its own set of unique challenges, but using collaboration tools like [Whimsical.com](https://whimsical.com/) allows everyone to take part whether they're in the office or at home.
 * Based on the wireframes sketched off during these sessions UX and Design will then create interactive versions that mimic the main interactions. These will then be user testing over the next couple of weeks. While not using real data the user testing will reveal any pain points and usability issues with the proposed user journey and search functionality. Depending in the user research findings next steps could be to iterate on the wireframes and retest or to proceed to HTML prototyping.
-* This week will also see the development teams from both TNA and Numiko/K-Int getting together to consider the data and technical approach to building the search application based on the proposed wireframes. In particular how we configure OpenSearch in combination with CIIM, Wagtail and the Kong gateway API to deliver the presentation of results sets. 
+* This week will also see the development teams from both TNA and Numiko/K-Int getting together to consider the data and technical approach to building the search application based on the proposed wireframes. In particular how we configure OpenSearch in combination with CIIM, Wagtail and the Kong gateway API to deliver and prioritise the presentation of archival and interpretive content.
  
 ## Don't forget
 
