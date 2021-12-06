@@ -1,15 +1,14 @@
 
 ## What we did last week
 
-* Summary of wireframing workshops and what was agreed during the discussions.
-* Begun work on interactive versions of thee wireframes, that will allow users to click through a user journey. This is important to test the approach we're proposing for the MVP, especially with the presentation of data buckets and filters.
-* Reviewing wireframes with partners to reality check the feasibility of our approach.
-* Agreed the filters available should be 'data led' and not predetermined by what we currently have on Discovery, except for key filters such as date, department, collection etc. This way we can leverage the benefits of CIIM and OpenSearch to make available filters that may provide more ways to explore the catalogue.
+* During the two wireframing workshops we sketched out an initial idea for our MVP search, discussing the key interactions and usability issues as we went. Along the way we made decisions to help with the technical implementation and limits of our data. This initial approach groups results into 'buckets' (presented as tabs) to allow users to clearly navigate results from TNA, other archives, website content and media. This approach also allows the filters for each bucket to organically change in each tab. 
+* Following on from the workshops we begun work on interactive versions of the wireframes. These will allow users to click through a user journey and test out how the information will be presented using sample search results. The user testing will provide valuable feedback on the approach we're proposing for the MVP. It will also tells us if elements are working or not meeting user needs and expectations.
+* We also reviewed the wireframes with Numiko/K-Int to reality check the feasibility of our approach. Thankfully there were no major concerns. During that review session we agreed that the filters available should be 'data led' and not predetermined by what we currently have on Discovery, except for key filters such as date, department, collection etc. This way we can leverage the benefits of CIIM and OpenSearch to make available filters that may provide more ways to explore the catalogue.
 
 
 ## What we're doing next week
-* Sprint 2 begins - focus on user testing the interactive wireframes, starting on UI design and data work in preparation for development in Jan. Sprint 2 will take us up to the 21 Dec, when we'll be breaking for Christmas and New Year.
-* Reviewing wireframes with UX ahead of user testing. This will help the UX team prepare a testing script and also allow us to review our assumptions about the search interface.
+* Sprint 2 begins on Tuesday. The focus of this last sprint before the Christmas break will be on user testing the interactive wireframes, starting on UI design and data work in preparation for development in Jan.
+* We'll be reviewing wireframes with the UX team ahead of user testing. This will help prepare a testing script and also allow us to review  assumptions being made about the search so far. 
 * UI design will begin this week. We'll be taking a two steps approach to the UI. The first step will be an initial layout and then a second UI to present the new filters.
  
 ## Don't forget
