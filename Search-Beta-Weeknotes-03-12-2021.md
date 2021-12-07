@@ -9,7 +9,7 @@
 
 ## What we're doing next week
 * Sprint 2 begins on Tuesday. The focus of this last sprint before the Christmas break will be on user testing the interactive wireframes, starting on UI design and data work in preparation for development in Jan.
-* We'll be reviewing wireframes with the UX team ahead of user testing. This will help prepare a testing script and also allow us to review  assumptions being made about the search so far. 
+* We'll be reviewing wireframes with the UX and Metrics teams ahead of user testing. This will help prepare a testing script and also allow us to review  assumptions being made about the search so far. 
 * As mentioned the initial work on the UI design will also begin this week. We'll be taking a two step approach to designing the search interface. The first step will be the layout of the page and the basic look and feel. Second will be a more specific UI to present the new filters, once they have been finalised.
  
 ## Don't forget
