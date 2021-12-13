@@ -1,0 +1,16 @@
+
+## What we did last week
+
+* Retro for Sprint 1, in which we highlighted the need not to put too many of our eggs in one basket at this early stage. While we have high confidence in our initial approach we need to be open to other approaches, should user testing evidence an unsuccessful user experience. 
+* Work was completed on the [interactive wireframes](https://preview.uxpin.com/de125cb31c4168bf473caa68d308534bb4861265#/pages/144489885/simulate/no-panels?mode=vhid) after a review of the pages with UX and Metrics in preparation for user testing. These wireframes will give us a lot of insight into how users perceive this approach to the search results, in particular the 'buckets' of data (presentation here as tabs).
+
+
+## What we're doing next week
+* Show and Tell on Tuesday at 2pm, when we'll be running through the user journey, user flow and wireframes work.
+* User testing the interactive wireframes in Sheffield. We've been working with K-Int to recruit new users who have very little experience of archives or TNA, so that their experience is not shaped by previous usage of the Discovery search.
+* Design work on the Search UI will begin.
+* As for most of the UK, our teams will be switching to remote working from Monday. While many of us have become use to this arrangement, it does bring its challenges and we'll be ensuring everyone has the time they need to adjust.
+ 
+## Don't forget
+
+* If you would like us to talk about the Search Beta (or Etna) with your team, please get in contact with either Ruth Roberts, Maria Cieslak or Simon Wilkes so we can organise a call.
