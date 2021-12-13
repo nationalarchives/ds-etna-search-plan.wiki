@@ -8,7 +8,7 @@
 
 
 ## What we're doing next week
-* We'll be holding a Digital Services Show and Tell on Tuesday 14 at 2pm. The Search team we'll be running through the sesrch user journey, user flow and wireframes, while other teams will show other Etna-related work.
+* We'll be holding a Digital Services **Show and Tell** on **Tuesday 14 at 2pm**. The Search team we'll be running through the search user journey, user flow and wireframes, while other teams will show other Etna-related work.
 * User testing the interactive wireframes will take place in Sheffield this week. We've been working with K-Int to recruit new users who have very little experience of archives or TNA, so that their experience is not shaped by previous usage of the Discovery search.
 * Design work on the Search UI will begin.
 * As for most of the UK, our teams will be switching to remote working from Monday. While many of us have become use to this arrangement, it does bring its challenges and we'll be ensuring everyone has the time they need to adjust.
