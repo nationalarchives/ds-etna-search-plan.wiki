@@ -12,6 +12,7 @@
 * User testing the interactive wireframes will take place in Sheffield this week. We've been working with K-Int to recruit new users who have very little experience of archives or TNA, so that their experience is not shaped by previous usage of the Discovery search.
 * Design work on the Search UI will begin.
 * As for most of the UK, our teams will be switching to remote working from Monday. While many of us have become used to this arrangement, it does bring its challenges and we'll be ensuring everyone has the time they need to adjust.
+* This is also the last week of Search work, so the next weeknotes will be in Jan 2022. A very Merry Christmas and a Happy New Year from Digital Services.
  
 ## Don't forget
 
