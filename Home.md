@@ -9,3 +9,13 @@ The Search Beta is a new search service that aims to vastly improve our users ab
 * [Etna Search Weeknotes 19/11/2021](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-19-11-2021)
 * [Etna Search Weeknotes 12/11/2021](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-12-11-2021)
 * [Etna Search Weeknotes 05/11/2021](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-05-11-2021)
+
+## User research
+
+* [User journey (in Miro)](https://miro.com/app/board/o9J_lwoAXwA=/?moveToWidget=3074457366770146634&cot=14)
+
+## Wireframes
+
+* [User flow (v0.0.2)](https://github.com/nationalarchives/ds-etna-search)
+* [Wireframe sketches](https://whimsical.com/search-wireframes-8eJEu43YN77wyMwoX7wmac)
+* [Interactive wireframes (v1)](https://preview.uxpin.com/de125cb31c4168bf473caa68d308534bb4861265#/pages/144489885/simulate/no-panels?mode=cvhid)
