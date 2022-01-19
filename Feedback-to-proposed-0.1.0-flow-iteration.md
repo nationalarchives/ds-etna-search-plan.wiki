@@ -38,4 +38,8 @@ SW has responded to this
 
 SW has responded to this
 
+> Re. the point about the erroneous label 'Archives of UK and Northern Ireland' it might be worth simply stating 'Archives in the UK and beyond' since Archon contains details of repositories not just within all the home nations but also overseas, e.g. https://discovery.nationalarchives.gov.uk/results/a?_q=south%20wales
+
+**Response from GJ:** Flow has been updated to reflect this
+
 
