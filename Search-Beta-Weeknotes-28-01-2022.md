@@ -7,8 +7,8 @@
 
 ## What we're doing next week
 * We'll be starting coding the HTML front-end of the Search UI in preparation for initial development tasks. Moving into HTML is an important step, and allows us to conduct rigorous accessibility and usability testing of the frontend features to ensure our interface is compliant with accessibility guidelines. Working in HTML also means we can more readily test the interface on a variety of devices, seeing how they respond to different screen dimensions and operating systems, such as Windows, MacOS, iOS and Android.
-* We will also be working with Marketing help to make Etna's visual design consistent with the latest thinking on the brand, which is undergoing a revamp at the moment.
-* At the moment we aiming to launch the Search as an Open Beta in April, accompanied by all current Etna features that are ready for public testing. All teams in Digital Services are currently working on various aspects of this release, and discussions will continue on how best to synchronise these activities. Our Product Managers and Delivery Managers are working closely in this regard. Our priority is ensuring the teams can be properly supported and enable them to work efficiently, especially when resources are limited and timelines are tight. 
+* We will also be working with Marketing update Etna's visual design to be consistent with the latest thinking on the brand, which is undergoing a revamp at the moment. 
+* At the moment we aiming to launch the Search as an Open Beta in April, accompanied by all current Etna features (Collection Explorer and Insights) that are ready for public testing. All teams in Digital Services are currently working on various aspects of this release, and discussions will continue on how best to synchronise these activities. Our Product Managers and Delivery Managers are working closely in this regard. Our priority is ensuring the teams can be properly supported and enable them to work efficiently, especially when resources are limited and timelines are tight. 
  
 ## Don't forget
 
