@@ -11,9 +11,9 @@
 
 ## Open Beta update
 * We are now planning on launching an Open Beta in April. The primarily goal of the Open Beta is to gather feedback from users on the new Search service and fine tune the results based on further testing and analysis.
-# The Open Beta will also include full access to the Collection Explorer, new Insights pages and all areas of the catalogue through the search and hierarchy. 
-# Access to other archives records will also be included in the Open Beta.
-# Open Beta will have nightly updates in sync with Discovery, so that users can be confident the new search is returning the latest record information.
+* The Open Beta will also include full access to the Collection Explorer, new Insights pages and all areas of the catalogue through the search and hierarchy. 
+* Access to other archives records will also be included in the Open Beta.
+* Open Beta will have nightly updates in sync with Discovery, so that users can be confident the new search is returning the latest record information.
 * Toward the end of financial year we will formally launch a Public Beta, which will include more features and functionality to provide greater access to our collection.
 * We'll be publishing a full roadmap of our plans shortly.
  
