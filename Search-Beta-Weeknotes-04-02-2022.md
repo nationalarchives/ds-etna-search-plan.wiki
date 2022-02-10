@@ -8,6 +8,7 @@
 ## What we're doing next week
 * Sprint 5 planning takes place this week. We're now formally starting development, so many of the tasks concern the building of the basic Search pages to present search results data from the API as well as ongoing refinement of the data being returned. 
 * Also in this sprint we'll begin a review of the language and labels used in the Search interface. Much of the terminology has been inherited from Discovery, and may be out of date. Taking a human-centred approach ensures that the revisions will be clear, concise and written in Plain English, avoiding jargon and overly technical terms that users may not be familiar with.
+* Planning for the next round of user testing will get underway, with our UX team recruiting users for sessions in early March. We'll be testing the HTML prototype during these sessions.
 
 ## Open Beta update
 * We are now planning on launching an Open Beta in April. The primarily goal of the Open Beta is to gather feedback from users on the new Search service and fine tune the results based on further testing and analysis.
