@@ -11,7 +11,8 @@
 * Front-end and back-end development will continue, including looking at pagination between results pages.
 * We'll be reviewing the labels and language used in the Search interface to identify areas for improvement.
 * Though the catalogues (TNA and other archives) will make up the vast majority of the search coverage, there will be results from Insights and the Collection Explorer. We'll be catching up with colleagues in CEE to discuss additions and improvements to the Collection Explorer.
-* We'll be looking at the expected user journeys through Etna for the Open Beta, including an updated homepage to orientate users and navigation elements. 
+* We'll be looking at the expected user journeys through Etna for the Open Beta.
+* We'll also begin work on fleshing out ideas for a homepage and high-level navigation, both of which will allow users to find their way around the Open Beta website.
 
  
 ## Don't forget
