@@ -1,10 +1,10 @@
 
 ## What we're doing this week
 
-* Work progresses on the front-end HTML, with key components, interactions and UI elements being put in place. As with all our digital services ensuring interface is accessible and meets the [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) criteria for success is paramount. The front-end will be responsive - seamlessly supporting desktops, tablets and mobiles - so special consideration is being given for the experiences on each of these devices. 
-* Development is underway to create templates that will form the search application. This work includes plugging-in raw search results from the API. When the HTML is ready it will be merged into the templates to deliver the full experience to the user.
+* Work progresses on the front-end HTML, with key components, interactions and UI elements being put in place. As with all our digital services ensuring the interface is accessible and meets the [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) criteria for success is paramount. The front-end will be responsive - seamlessly supporting desktops, tablets and mobiles - so careful consideration is being given for the experiences on all of these devices. 
+* Development is underway to create templates that will form the search application. This work includes plugging-in raw search results from the API. When the HTML is ready, it will be merged into the templates to deliver the full experience to the user.
 * Planning and recruitment of the next round of user testing is ongoing. We're now expecting to conduct these sessions in the first week of March, when the front-end HTML will be ready.
-* Work has begun to design the metrics implementation for Search. This covers the anonymous data and interactions capturing the usage and, hopefully, successful user journeys within the search application. Capturing this information allows us to identify problem areas for improvement as well as generating reports to measure performance, audience engagement and conversion rates. Combined with a feedback mechanism qualitative and quantitive data like this helps us improve the service over time.
+* Work has begun to design the metrics implementation for Search. This covers the anonymous data and interactions capturing the usage and, hopefully, successful user journeys within the search application. Gathering this information will allow us to analyse and identify problem areas for improvement as well as generating reports to measure performance, audience engagement and conversion rates. Combined with a feedback mechanism qualitative and quantitive data like this helps us improve the service over time.
  
 
 ## What we're doing next week
