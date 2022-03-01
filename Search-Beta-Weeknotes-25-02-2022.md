@@ -10,8 +10,8 @@
 * User testing sessions to run through the search prototype. The prototype includes a mock-up of search results from 'secret agents' to show how such a search would render the results.
 * Show and Tell - running through the front-end HTML work and a first look at the results from the API. All teams working on Etna will be updating on their progress, including a look at the latest versions of Insights pages and the Details page work.
 * Our thoughts will be turning to Etna's Information Architecture and homepage. These are two key elements that will help users navigate the Etna features, including search. Initially there will be only a small number of available features, but these will expand over time. So the IA and navigation, like all things Etna, will be developed to scale and flex accordingly. However, our initial focus is to provide clear routes to navigate the Open Beta.
-* Updating API to work with buckets
-* Data ingest to bring in MYC data into Etna.
+* Updating API to work with buckets, which structure the results into different groupings
+* Putting live a process to ingest data from MYC (Manage Your Collections) into Etna.
  
 ## Don't forget
 
