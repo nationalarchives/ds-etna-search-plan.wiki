@@ -4,7 +4,8 @@
 * The [latest version](http://ds-etna-search.herokuapp.com/) if the front-end HTML includes additional mock data and changes from the recent content review of the labels and language.
 * Work also continues to integrate the front-end HTML into the Django templates. To prepare for this the HTML has been marked up by the developers to identify where the metadata from the API will be displayed on the page. This includes standard fields such as description, date, held by and reference.
 * Related to this is the population of filters, facets and sorting functionality, all key data driven elements that enable users to configure searches and refine their results.
- 
+* We'll be investigating the current business rules around search results.
+* With the first release of our MVP expect next sprint, we'll be formulating a UAT (User Acceptance Testing) plan to put the search through its paces. UAT will allow us to identify potential configuration issues, such as the relevancy of results.
 
 ## What we're doing next week
 * User research sessions will be run this week to test the search prototype.The findings from these sessions will be used to inform the next round of changes and help us identify any pain points that are causing users problems.
