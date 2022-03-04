@@ -10,7 +10,7 @@
 * User research sessions will be run this week to test the search prototype.The findings from these sessions will be used to inform the next round of changes and help us identify any pain points that are causing users problems.
 * We'll be holding a Show and Tell on Tues 12pm. We'll be running through the front-end HTML work and a first look at the results from the API. All teams working on Etna will also be updating on their progress, including a look at the latest versions of Insights pages and the Details page work.
 * Our thoughts will be turning to Etna's Information Architecture and homepage. These are two key elements that will help users navigate the Etna features, including search. Initially there will be only a small number of available features, but these will expand over time. So the IA and navigation, like all things Etna, will be developed to scale and flex accordingly. However, our initial focus is to provide clear routes to navigate the Open Beta.
-* The HTML views, including optimising the interactions for small-screen devices, are expected to be completed this week.
+* The mobile HTML views, including optimising the interactions for small-screen devices, are expected to be completed this week.
 * Work on the API will continue, including the population of metadata for the 'buckets', as well as totals for results found for a given search term.
 * To help keep the Etna data in sync with Discovery, we'll be putting in place a process to ingest data from MYC (Manage Your Collections). MYC includes regular updates from other archives around the UK, so keeping Etna updated with this information is key. This process will allow nightly updates to happen automatically.
  
