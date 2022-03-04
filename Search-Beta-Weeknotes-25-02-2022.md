@@ -1,7 +1,7 @@
 
 ## What we're doing this week
 
-* Development continues at a pace, as we approach the final sprint with our suppliers. The focus for the remaining three weeks is the first release of our MVP, will all the core functionality that we have identified. Work on search will continues for the next few months, including further enhancements and iterations based on user and functional testing.
+* Development continues at a pace, as we approach the final sprint with our suppliers. The focus for the remaining three weeks is the first release of our MVP.
 * The front-end HTML is now almost complete. The [latest version](http://ds-etna-search.herokuapp.com/) includes mock data and changes from the recent content review of the labels and language.
 * Work also continues to integrate the front-end HTML into the Wagtail Django templates. To prepare for this the HTML has been marked up by the developers to identify where the metadata from the API will be displayed on the page. Standard fields are included - such as description, date, held by and reference - as well as the population of filters, facets and sorting functionality, all key data driven elements that enable users to configure searches and refine their results.
 * To ensure search is consistent with the current Discovery search we'll be identifying and reviewing the current business rules. These rules govern which results appear at the top of searches as well as 'boosted' results, such as catalogue references. This will require fine-tuning over the coming weeks as we move into the testing phase.
