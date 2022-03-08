@@ -22,6 +22,8 @@ The Search Beta is a new search service that aims to vastly improve our users ab
 
 ## User research
 
+* [Iteration 1 desktop analysis ](https://docs.google.com/document/d/1QJkvgyGhtIypxEUJ2_Aw5qnh2TeqfP_eIps85zWJNmg/edit#)
+* [Iteration 1 mobile analysis](https://docs.google.com/document/d/1zyV6V0_PEaQ_kyovHaLc0Ejpne0ZjZfIIuce1-4Hmxg/edit#heading=h.2ici12lmon0d)
 * [User journey (in Miro)](https://miro.com/app/board/o9J_lwoAXwA=/?moveToWidget=3074457366770146634&cot=14)
 
 ## Wireframes
