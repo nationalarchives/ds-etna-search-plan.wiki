@@ -2,6 +2,7 @@
 The Search Beta is a new search service that aims to vastly improve our users ability to find records and content. This wiki is a home for published user research, weeknotes and technical documentation related to this project.
 
 ##  Weeknotes
+* [Etna Search Weeknotes 25/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-25-02-2022)
 * [Etna Search Weeknotes 18/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-18-02-2022)
 * [Etna Search Weeknotes 11/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-11-02-2022)
 * [Etna Search Weeknotes 04/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-04-02-2022)
