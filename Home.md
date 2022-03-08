@@ -28,7 +28,7 @@ The Search Beta is a new search service that aims to vastly improve our users ab
 
 ## Wireframes
 
-* [User flow (v0.0.2)](https://github.com/nationalarchives/ds-etna-search)
-* [Wireframe sketches](https://whimsical.com/search-wireframes-8eJEu43YN77wyMwoX7wmac)
-* [Interactive wireframes (v1)](https://preview.uxpin.com/de125cb31c4168bf473caa68d308534bb4861265#/pages/144489885/simulate/no-panels?mode=cvhid)
-& [Search UI](https://docs.google.com/document/d/1zyV6V0_PEaQ_kyovHaLc0Ejpne0ZjZfIIuce1-4Hmxg/edit#heading=h.2ici12lmon0d)
+* [User flows (GitHub)](https://github.com/nationalarchives/ds-etna-search)
+* [Wireframe sketches (Whimsical)](https://whimsical.com/search-wireframes-8eJEu43YN77wyMwoX7wmac)
+* [Interactive wireframes iteration 1 (UXPin)](https://preview.uxpin.com/de125cb31c4168bf473caa68d308534bb4861265#/pages/144489885/simulate/no-panels?mode=cvhid)
+* [Search UI (Miro)](https://docs.google.com/document/d/1zyV6V0_PEaQ_kyovHaLc0Ejpne0ZjZfIIuce1-4Hmxg/edit#heading=h.2ici12lmon0d)
