@@ -11,8 +11,8 @@
 * We'll be arranging the first round of in-house user acceptance testing (UAT) for the first week of April. This will be largely focused on the Catalogue results to ensure the data being returned is accurate and expected. As previously mentioned we've indexed all data and calibrated results based on updated search and business logic. Our approach is 'precision over recall', so the results should be more relevant and, hopefully, more accurate. Inevitably this means the results may not easily be compared like for like with Discovery, as the logic is different on both systems. But our catalogue and collection experts will be able to assess the quality of results and identify any inconsistencies in the data being returned. This testing will likely take place in two rounds, with fixes and updates between to hopefully address any issues that are identified.
 * Our next **Show and Tell** is on **Thursday 7 April**. We'll be demoing the first stable release of search as well as updates on progress from all teams working on Etna.
 
-## Take part in testing
-* If you would like to take part in testing the new search service and have some spare time in the first and second week of April, then please get in contact with Guy Grannum for more information.
+## Help us test search
+* As mentioned we'll be making search available for in-house testing during the first and second weeks of April. If you would like to take part in testing then please do get in contact with Guy Grannum for more information.
  
 ## Don't forget
 
