@@ -6,6 +6,7 @@ The Search Beta is a new search service that aims to vastly improve our users ab
 * [HTML front end with mock data](http://ds-etna-search.herokuapp.com/)
 
 ##  Weeknotes
+* [Etna Search Weeknotes 25/03/2021](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-25-03-2022)
 * [Etna Search Weeknotes 25/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-25-02-2022)
 * [Etna Search Weeknotes 18/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-18-02-2022)
 * [Etna Search Weeknotes 11/02/2022](https://github.com/nationalarchives/ds-etna-search/wiki/Search-Beta-Weeknotes-11-02-2022)
